@@ -1,7 +1,10 @@
 # short-form-captions
 
-Turns word timestamps from Whisper or any other speech-to-text tool into SRT, WebVTT or ASS captions for vertical video. The ASS
-output is placed inside the area TikTok, Instagram Reels, YouTube Shorts and Facebook Reels all leave clear in their published
+Turns word timestamps from Whisper or any other speech-to-text tool into SRT, WebVTT or ASS captions for vertical video.
+
+Made by [ViewGum](https://viewgum.com).
+
+The ASS output is placed inside the area TikTok, Instagram Reels, YouTube Shorts and Facebook Reels all leave clear in their published
 9:16 ad safe zones, with word-by-word highlighting if you want it. SRT and WebVTT are caption files: YouTube Studio takes SRT
 or WebVTT ([YouTube Help](https://support.google.com/youtube/answer/2734698?hl=en)) and Facebook takes SRT for a video on your
 profile ([Facebook Help](https://www.facebook.com/help/www/261764017354370)); for the other apps, burn the ASS into the picture. It also checks any SRT or WebVTT file for reading speed, line length, line count, duration and gaps against
@@ -191,5 +194,7 @@ node test.mjs
 Code: MIT ([LICENSE](LICENSE)). Data ([data/guidelines.json](data/guidelines.json)): CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)),
 except the quoted guideline text, which belongs to its publishers. [NOTICE](NOTICE) says which covers what.
 
-Maintained by [ViewGum](https://viewgum.com), which makes finished vertical shorts with [captions timed to the
-voice](https://viewgum.com/auto-captions-for-shorts) if you would rather not edit them yourself.
+Maintained by [ViewGum](https://viewgum.com). To burn an SRT or WebVTT file into a video in your browser without installing
+anything, use [Add subtitles to a video](https://viewgum.com/tools/add-subtitles-to-video). ViewGum also makes finished
+vertical shorts with [captions timed to the voice](https://viewgum.com/auto-captions-for-shorts) if you would rather not edit
+them yourself.
